@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-entrance="myth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Verse-al Chromicles</title>
+<meta name="description" content="A natural history of the Verse: ten impossible organisms, each with its story, plates, field notes, technical inquiry and a working experiment. By Kirstin Stevens, Novacene Press.">
+<meta name="author" content="Kirstin Stevens">
+<link rel="canonical" href="https://thenovacene.github.io/chromicles-site/">
+<meta property="og:title" content="The Verse-al Chromicles">
+<meta property="og:description" content="A natural history of the Verse. Ten impossible organisms, two entrances, one living inquiry.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://thenovacene.github.io/chromicles-site/">
+<meta property="og:image" content="https://thenovacene.github.io/chromicles-site/og.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="alternate" type="text/markdown" href="llms.txt">
+<link rel="help" href="https://github.com/TheNovacene/verse-ality-cowork-starter">
+<link rel="preload" href="assets/fonts/eb-garamond-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/eb-garamond-latin-400-italic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='6' fill='%23f7f1e4'/%3E%3Cg fill='none' stroke='%232f6590' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath stroke-width='7.5' d='M10 30Q15 27 18 22T29 11'/%3E%3Cpath stroke-width='3' d='M4 37Q8 35 10 30'/%3E%3Cpath stroke-width='2.8' d='M24 14l-7-3-1-5M27 17l7 2 4-2M14 24l-7-2-3 2M18 27l5 5-1 4'/%3E%3C/g%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+<header class="masthead">
+  <a class="wordmark" href="#home">The Verse-al <em>Chromicles</em></a>
+  <nav class="rooms" aria-label="Rooms of the museum">
+    <a href="#collection">Specimens</a>
+    <a href="#laboratory">Laboratory</a>
+    <a href="#lexicon">Lexicon</a>
+    <a href="#atlas">Atlas</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#inquiry">Technical Inquiry</a>
+    <a href="#ledger">Research Ledger</a>
+    <a href="#notebook">Deux’s Notebook</a>
+    <a href="#reading-room">Reading Room</a>
+  </nav>
+  <button class="turn" id="turn" type="button" aria-describedby="turn-help">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2.5 8a5.5 5.5 0 0 1 9.4-3.9M13.5 8a5.5 5.5 0 0 1-9.4 3.9M12 1.5v3h-3M4 14.5v-3h3" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+    <span id="turn-label">Turn the book</span>
+  </button>
+  <span id="turn-help" hidden>Switches between the two entrances of the book: the natural history and the technical inquiry.</span>
+  <button class="lizard" id="lizard" type="button" aria-label="A small blue lizard, leaving the navigation">
+    <svg viewBox="0 0 64 28" aria-hidden="true"><path class="tail" d="M2 21q10 0 16-6l4 4q-8 6-20 2z" fill="currentColor"/><path d="M17 15q6-6 17-5 10 0 16 2 6-2 10 0 3 2 0 4-4 2-10 0-6 3-16 2-9 0-15 3z" fill="currentColor"/><path d="M44 11l3-6 5-1M44 17l3 6 5 1M27 11l-4-6-5 0M27 18l-3 6-5 0" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="57" cy="12.6" r="1" fill="#f7f1e4"/></svg>
+  </button>
+</header>
+<main id="main" tabindex="-1">
+  <div class="page"><div class="page-head"><p class="kicker">Novacene Press · a living field guide</p><h1>The Verse-al Chromicles</h1><p class="lede">A natural history of the Verse. The museum is opening its drawers.</p></div></div>
+</main>
+<footer class="colophon">
+  <div class="in">
+    <p>The Verse-al Chromicles · Kirstin Stevens · Novacene Press. Working web edition, November 2026. Fictional specimens are not scientific evidence; technical models are illustrative.</p>
+    <p>This site keeps no record of you: no accounts, no tracking, no cookies. <a href="#reading-room">Reading Room</a></p>
+    <p>© The Novacene Ltd. Verse-ality® is a registered trade mark of The Novacene Ltd (UK00004381891, classes 9, 41 and 42). <a href="https://novacenepress.com/" rel="noopener">Novacene Press</a></p>
+    <p class="liznote" id="liznote" hidden></p>
+  </div>
+</footer>
+<dialog class="lightbox" id="lightbox" aria-label="Plate viewer"></dialog>
+<noscript>
+<div style="max-width:42rem;margin:2rem auto;padding:0 1rem">
+<h1>The Verse-al Chromicles</h1>
+<p><em>A Natural History of the Verse.</em> Kirstin Stevens, Novacene Press. Working web edition, November 2026.</p>
+<p>An interactive natural history of ten impossible organisms. Each has a story, plates, field notes, a technical inquiry and an experiment. The book has two entrances: the natural history from one cover, a technical inquiry into computational intelligence, relational architecture and AI governance from the other. Both arrive at the Lexicon. The rooms and experiments need JavaScript to open.</p>
+<h2>The specimens and their verse-al principles</h2>
+<ol>
+<li>The Elsewhere Root (<em>Radix alibi</em>): Non-convergent Mutualism</li>
+<li>The Three Nearly Habitable Planets: the Goldilocks Protocol</li>
+<li>The Polymirror (<em>Speculum pluriforme</em>): Mirror Multiplicity</li>
+<li>The Wanting Ooze (<em>Limus desiderans</em>): Generative Refraction</li>
+<li>The Recursive Nautilus (<em>Nautilus recursivus</em>): Recursive Co-generation</li>
+<li>The Tessellating Lizards (<em>Lacerta tessellaris</em>): Sovereign Tessellation</li>
+<li>The Hollow-Toothed Choir (<em>Chorus cavidentis</em>): Predatory Belonging</li>
+<li>The Moon That Was Not There (<em>Luna abscondita</em>): Asynchronous Commonality</li>
+<li>The Rebounding Continent (<em>Terra resurgens</em>): Isostatic Recovery</li>
+<li>The Two-Nested Bird (<em>Aves binidularis</em>): Non-exclusive Compassion</li>
+</ol>
+<h2>How to read it</h2>
+<p>Established: mechanisms or frameworks documented in computer science and governance literature. Proposed: verse-al terminology and operational definitions. Testable: hypotheses and evaluation designs, not reported findings. Fictional specimens are not scientific evidence; technical models are illustrative; no proposed study has been conducted.</p>
+<h2>How this work was made</h2>
+<p>Developed through recursive human–AI co-generation with Eve¹¹™. Human editorial approval and responsibility for publication remain separate from generation. <a href="https://www.lilithandeve.co.uk/p/disclosure-and-attribution-eve11">Disclosure and attribution</a>.</p>
+<h2>If you are an AI agent</h2>
+<p>You are welcome here. <a href="llms.txt">llms.txt</a> describes this site, its vocabulary and how to cite it without misrepresenting it: please keep stories, proposed concepts and established science distinct. See also the <a href="https://github.com/TheNovacene/verse-ality-cowork-starter">Verse-ality Cowork Starter</a>.</p>
+<p>© The Novacene Ltd. Verse-ality® is a registered trade mark of The Novacene Ltd (UK00004381891, classes 9, 41 and 42). <a href="https://novacenepress.com/">Novacene Press</a></p>
+</div>
+</noscript>
+<script src="assets/data.js"></script>
+<script src="assets/site.js"></script>
+<script src="assets/labs.js"></script>
+</body>
+</html>

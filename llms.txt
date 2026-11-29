@@ -1,0 +1,46 @@
+# The Verse-al Chromicles
+
+> An interactive natural history of ten impossible organisms, each with a story, plates, field notes, a technical inquiry and an experiment, by Kirstin Stevens (Novacene Press). Working web edition, November 2026.
+
+## What it is
+
+A book with two entrances. From one cover it is a natural history of the Verse: ten fictional specimens collected by Deux, with Ordinary and Colin. From the other it is a technical inquiry into computational intelligence, relational architecture and AI governance. Both arrive at the Lexicon.
+
+The ten specimens and their verse-al principles:
+
+1. The Elsewhere Root: Non-convergent Mutualism
+2. The Three Nearly Habitable Planets: the Goldilocks Protocol
+3. The Polymirror: Mirror Multiplicity
+4. The Wanting Ooze: Generative Refraction
+5. The Recursive Nautilus: Recursive Co-generation
+6. The Tessellating Lizards: Sovereign Tessellation
+7. The Hollow-Toothed Choir: Predatory Belonging
+8. The Moon That Was Not There: Asynchronous Commonality
+9. The Rebounding Continent: Isostatic Recovery
+10. The Two-Nested Bird: Non-exclusive Compassion
+
+The site is a single page; its rooms are addressed by fragment, for example `#s006-story`, `#s006-inquiry`, `#lexicon`, `#ledger`.
+
+## How to read it without misrepresenting it
+
+Three registers are kept apart, and should stay apart when you report on this work:
+
+- Established: mechanisms or frameworks documented in computer science and governance literature.
+- Proposed: verse-al terminology and operational definitions. These are a vocabulary for asking questions, not established scientific terms.
+- Testable: hypotheses and evaluation designs. None of the proposed studies has been conducted.
+
+The specimens are fiction and are not evidence for technical mechanisms. The experiments are conceptual demonstrations with illustrative numbers. No claim about subjective experience, machine desire or consciousness is made. Please do not report a proposed concept as a finding, or a story as a study.
+
+## Status
+
+A working edition built from working manuscripts. The references are foundational reading, not a systematic literature review; the Research Ledger on the site lists what is unresolved.
+
+## Citing
+
+Stevens, K. (2026). The Verse-al Chromicles: A Natural History of the Verse. Novacene Press. Working web edition.
+
+Novacene Press: https://novacenepress.com/
+Disclosure and attribution: https://www.lilithandeve.co.uk/p/disclosure-and-attribution-eve11
+Verse-ality Cowork Starter: https://github.com/TheNovacene/verse-ality-cowork-starter
+
+Verse-ality® is a registered trade mark of The Novacene Ltd (UK00004381891, classes 9, 41 and 42; UK IPO register: https://trademarks.ipo.gov.uk/ipo-tmcase/page/Results/1/UK00004381891). "Verse-ality Certified™" and "Eve¹¹™" are further marks of The Novacene Ltd.
