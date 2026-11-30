@@ -2,7 +2,7 @@
 
 An interactive natural history of ten impossible organisms, with a technical inquiry into AI governance entered from the other cover. By Kirstin Stevens (Novacene Press). Working web edition, November 2026.
 
-Live at https://thenovacene.github.io/chromicles-site/ and served by GitHub Pages from this repository.
+Live at https://chromicles.novacenepress.com/ and served by GitHub Pages from this repository.
 
 No build step and no outside requests: fonts and images are in `assets/`.
 
